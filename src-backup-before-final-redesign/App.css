@@ -1,0 +1,166 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #090e19;
+  color: #eaf2ff;
+}
+
+.laboratory {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 80% 20%, #142c48 0%, transparent 45%),
+    #090e19;
+}
+
+.navbar {
+  height: 85px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #23364b;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.logo span,
+.welcome h1 span {
+  color: #37d6d0;
+}
+
+.status {
+  color: #72e6b2;
+  font-size: 12px;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #49e4a0;
+  box-shadow: 0 0 12px #49e4a0;
+}
+
+.dashboard {
+  max-width: 1100px;
+  margin: auto;
+  padding: 110px 30px;
+}
+
+.subtitle {
+  color: #37d6d0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+}
+
+.welcome h1 {
+  font-size: clamp(36px, 6vw, 64px);
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.welcome > p:last-child {
+  color: #9aabc0;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.experiment-card {
+  margin-top: 65px;
+  padding: 38px;
+  max-width: 700px;
+  background: rgba(22, 37, 57, 0.85);
+  border: 1px solid #29435c;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px #0005;
+}
+
+.card-label {
+  color: #37d6d0;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.experiment-card h2 {
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.experiment-card > p {
+  color: #9aabc0;
+  margin-bottom: 35px;
+}
+
+.experiment-info {
+  display: flex;
+  gap: 65px;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+.experiment-info div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.experiment-info small {
+  color: #8399b1;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.experiment-info strong {
+  color: #eaf2ff;
+  font-size: 17px;
+}
+
+.start-button {
+  background: #20bdb8;
+  color: #07131d;
+  border: none;
+  padding: 16px 25px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.start-button:hover {
+  background: #65e9df;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    padding: 75px 22px;
+  }
+
+  .experiment-info {
+    gap: 25px;
+  }
+
+  .experiment-card {
+    padding: 25px;
+  }
+}
